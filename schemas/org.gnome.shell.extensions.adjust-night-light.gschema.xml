@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.adjust-night-light" path="/org/gnome/shell/extensions/adjust-night-light/">
+    <key name="min-temperature" type="i">
+      <default>1000</default>
+      <summary>Minimum color temperature</summary>
+      <description>Lowest temperature in Kelvin used for the slider range.</description>
+    </key>
+    <key name="max-temperature" type="i">
+      <default>6500</default>
+      <summary>Maximum color temperature</summary>
+      <description>Highest temperature in Kelvin used for the slider range.</description>
+    </key>
+    <key name="show-when-disabled" type="b">
+      <default>true</default>
+      <summary>Show slider when Night Light is disabled</summary>
+      <description>When false, hide the temperature slider while Night Light is off.</description>
+    </key>
+  </schema>
+</schemalist>
+

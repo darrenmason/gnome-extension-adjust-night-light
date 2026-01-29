@@ -1,0 +1,9 @@
+{
+  "uuid": "adjust-night-light@darren",
+  "name": "Adjust Night Light",
+  "description": "Toggle and adjust GNOME Night Light color temperature from Quick Settings or the top bar.",
+  "shell-version": ["43", "44", "45", "46", "47"],
+  "settings-schema": "org.gnome.shell.extensions.adjust-night-light",
+  "url": "https://example.invalid/adjust-night-light"
+}
+
